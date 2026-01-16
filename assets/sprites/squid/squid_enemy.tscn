@@ -1,0 +1,46 @@
+[gd_scene load_steps=7 format=3 uid="uid://qo0a2evsn20i"]
+
+[ext_resource type="Texture2D" uid="uid://jk6ekjt83n6e" path="res://assets/sprites/squid/squid.png" id="1_gq1fw"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4d2wg"]
+atlas = ExtResource("1_gq1fw")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qjjce"]
+atlas = ExtResource("1_gq1fw")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jjk63"]
+atlas = ExtResource("1_gq1fw")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_571xj"]
+atlas = ExtResource("1_gq1fw")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_l2pnq"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4d2wg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qjjce")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jjk63")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_571xj")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="squid_Enemy" type="CharacterBody2D"]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_l2pnq")
+autoplay = "default"
+frame_progress = 0.9376482

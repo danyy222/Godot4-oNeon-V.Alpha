@@ -1,0 +1,16 @@
+[gd_scene load_steps=3 format=3 uid="uid://bay14jji4ujnh"]
+
+[ext_resource type="PackedScene" uid="uid://dywpr4sgc37eh" path="res://assets/sprites/Onion/oneon_char.tscn" id="1_mlf6e"]
+[ext_resource type="PackedScene" uid="uid://8sba1e0umkgv" path="res://assets/sprites/squid/red_squid_enemy.tscn" id="3_v1wow"]
+
+[node name="GameScene" type="Node2D"]
+
+[node name="OneonChar" parent="." instance=ExtResource("1_mlf6e")]
+position = Vector2(-108, -9)
+
+[node name="mainCamera" type="Camera2D" parent="."]
+position = Vector2(-6, -31)
+zoom = Vector2(3.755, 3.755)
+
+[node name="squid_Enemy2" parent="." instance=ExtResource("3_v1wow")]
+position = Vector2(105, -13)

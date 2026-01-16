@@ -1,0 +1,46 @@
+[gd_scene load_steps=7 format=3 uid="uid://dywpr4sgc37eh"]
+
+[ext_resource type="Texture2D" uid="uid://bqhrga3bd5itq" path="res://assets/sprites/Onion/Onion_Idle1.png" id="1_kgkx8"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pahjm"]
+atlas = ExtResource("1_kgkx8")
+region = Rect2(0, 0, 100, 100)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_uvty6"]
+atlas = ExtResource("1_kgkx8")
+region = Rect2(100, 0, 100, 100)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4q531"]
+atlas = ExtResource("1_kgkx8")
+region = Rect2(200, 0, 100, 100)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bv36t"]
+atlas = ExtResource("1_kgkx8")
+region = Rect2(300, 0, 100, 100)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_t4u5h"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pahjm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_uvty6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4q531")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bv36t")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="OneonChar" type="CharacterBody2D"]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_t4u5h")
+autoplay = "default"
+frame_progress = 0.7509373
